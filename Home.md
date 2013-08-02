@@ -1,5 +1,13 @@
 This wiki holds documentation relating to how to check out, build, develop and use the Epiphany SDK.
 
+Before Reading
+--------------
+
+Make sure you are familiar with the following concepts:
+* [Command line interfaces](http://en.wikipedia.org/wiki/Command-line_interface) and [bash](http://en.wikipedia.org/wiki/Bash_%28Unix_shell%29) in particular
+* [git](http://en.wikipedia.org/wiki/Git_%28software%29)
+* [gcc](http://en.wikipedia.org/wiki/GNU_Compiler_Collection)
+
 General Requirements
 --------------------
 
