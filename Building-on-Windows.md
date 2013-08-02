@@ -1,4 +1,4 @@
-This page provides details regarding building the SDK under Windows. It is intended to compliment the [[Building the SDK]] page. This page currently only deals with Cygwin, though instructions will be added later as to how to deal with MinGW based systems.
+This page provides details regarding building the SDK under Windows. It is intended to complement the [[Building the SDK]] page. This page currently only deals with Cygwin, though instructions will be added later as to how to deal with MinGW based systems.
 
 Cygwin
 ------
