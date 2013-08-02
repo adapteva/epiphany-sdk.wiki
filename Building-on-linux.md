@@ -1,4 +1,4 @@
-This page provides details regarding building the SDK under Linux. It is intended to compliment the [[Building the SDK]] guide.
+This page provides details regarding building the SDK under Linux. It is intended to complement the [[Building the SDK]] guide.
 
 The build script has been sucessfully tested under Debian 6.0, Fedora 17 and Ubuntu 12.10.
 
