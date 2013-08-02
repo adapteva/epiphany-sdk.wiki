@@ -2,6 +2,8 @@ This page provides details regarding building the SDK under Linux. It is intende
 
 The build script has been sucessfully tested under Debian 6.0, Fedora 17 and Ubuntu 12.10.
 
+**Warning:** The builds are currently confirmed to be broken with very recent development tools(e.g. latest Arch Linux). In a worst case scenario, you can run Debian 6 in a virtual machine to perform the build, this is confirmed to work.
+
 ### Debian
 With a standard Debian Desktop installation, the following packages need to be installed in order to build the SDK:
 
