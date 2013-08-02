@@ -16,13 +16,12 @@ found on their respective build pages.
 Downloading the SDK
 -------------------
 
-The SDK can be downloaded and built by cloning the required repositories. Currently these are the SDK, GCC and sourceware repositories as demonstrated in [[Downloading the SDK]].
+The SDK can be downloaded and built by cloning the required repositories or using the download script. See [[Downloading the SDK]] for further details.
 
 Building the SDK
 ----------------
 
-Once downloaded, on most Linux like platforms, the SDK can be built
-simply by running the `build-toolchain.sh` script in the sdk repository. A guide to this script can be found in [[Building the SDK]].
+The toolchain and SDK are built in several steps, as described in [[Building the SDK]].
 
 More detailed information regarding how to build on [[Linux|Building on Linux]], [[Mac|Building on Mac]] and [[Windows|Building on Windows]] can be found on their respective pages.
 
@@ -32,7 +31,7 @@ Troubleshooting, Bug Reporting and Development.
 Issues building or using the SDK should be sent to the [Parallella
 SDK Forum](http://forums.parallella.org/viewforum.php?f=13). Bugs relating
 to the SDK should be reported to the
-[Epiphany SDK Bug Tracker](https://github.com/parallella/epiphany-sdk/issues).
+[Epiphany SDK Bug Tracker](https://github.com/adapteva/epiphany-sdk/issues).
 
 Please refer to [[Submitting Bug Reports]] and [[Submitting Patches]] for advice and best practices on submitting bug reports.
 
