@@ -3,7 +3,7 @@ This page acts as a short guide on how to build the SDK using the provided build
 **Please note:** Your source directory, build and work directories must not have spaces in their names. This is due to a limitation of the GNU Autotools.
 
 ### Checking out source
-Firstly, the source code of the SDK must be checked out from GitHub, as demonstrated in [[Downloading the SDK]].
+Firstly, the source code of the SDK must be downloaded, as demonstrated in [[Downloading the SDK]].
 
 To simplify things(and because a later build script requires it), you should store the directory into which you downloaded the sources in a variable.
 
