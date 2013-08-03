@@ -36,10 +36,11 @@ You will additionally need [GMP](http://gmplib.org/), [MPFR](http://mpfr.org/) a
 Download and extract these into your gcc directory, so that you get a directory structure like this:
 
 ```
-> gcc/
->   mpc/
->   mpfr/
->   gmp/
+${EPIPHANY_HOME}/
+  gcc/
+    mpc/
+    mpfr/
+    gmp/
 ```
 
 Direct download links(as of August 2013): [mpc](http://multiprecision.org/mpc/download/mpc-1.0.1.tar.gz) [mpfr](http://www.mpfr.org/mpfr-current/mpfr-3.1.2.tar.xz) [gmp](ftp://ftp.gmplib.org/pub/gmp-5.1.2/gmp-5.1.2.tar.lz)
