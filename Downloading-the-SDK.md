@@ -11,7 +11,7 @@ epiphany-sdk/
    epiphany-libs/
 ```
 These subdirectories can be retrieved from the [adapteva github repositories](https://github.com/adapteva/), for example with: 
-`git clone https://github.com/adapteva/epiphany-gcc gcc`. 
+`git clone https://github.com/adapteva/epiphany-gcc gcc`
 
 However, the more convenient method of downloading the sources is to use this [script](https://raw.github.com/adapteva/epiphany-sdk/master/download-toolchain.sh).
 
