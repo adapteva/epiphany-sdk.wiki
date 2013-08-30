@@ -26,9 +26,10 @@ Once begun, a successful build will end with the following message:
      **************************************************
 
 ### Installing the toolchain
-There should now be a `${EPIPHANY_HOME}/esdk.{x.y.z}/tools/e-gnu.armv{x}` directory. Move your compiled toolchain to this directory, e.g.
+There should now be a `${EPIPHANY_HOME}/esdk.{x.y.z}/tools/e-gnu.armv{x}` directory, if not create it manually and move your compiled toolchain to this directory, e.g.
 ```
-mv INSTALL/* esdk.5.13.07.10/tools/e-gnu.armv71/
+mkdir -p ../esdk.5.13.07.10/tools/e-gnu.armv7l/
+mv INSTALL/* ../esdk.5.13.07.10/tools/e-gnu.armv7l/
 ```
 
 ### Building the SDK
@@ -37,7 +38,7 @@ As before, simply running `build-sdk.sh` from the `${EPIPHANY_HOME}/sdk/` direct
 ### Adding the SDK to your PATH
 
 ```
-export PATH=${EPIPHANY_HOME}/tools/e-gnu/bin/:$PATH
+export PATH=${EPIPHANY_HOME}/esdk.5.13.07.10/tools/e-gnu/bin/:$PATH
 ```
 
 After this, typing `epiphany-elf-gcc` should run Epiphany GCC.
