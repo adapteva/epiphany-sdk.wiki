@@ -7,20 +7,20 @@ The build script has been sucessfully tested under Debian 6.0, Fedora 17 and Ubu
 ### Debian
 With a standard Debian Desktop installation, the following packages need to be installed in order to build the SDK:
 
-    bison flex libgmp3-dev libncurses-dev libmpc-dev libmpfr-dev texinfo
+    bison flex libgmp3-dev libncurses-dev libmpc-dev libmpfr-dev texinfo xzip lzip
 These packages can be installed via `apt-get install` or via the Synaptic Package Manager.
 
 ### Fedora
 With a standard Fedora Desktop install, these are instead named:
 
-    bison flex gcc gmp-devel libmpc-devel ncurses-devel mpfr-devel texinfo
+    bison flex gcc gmp-devel libmpc-devel ncurses-devel mpfr-devel texinfo xzip lzip
 
 These packages can be install via `yum install` or via Add/Remove Software which is found under Applications.
 
 ### Ubuntu
 With a standard Ubuntu Desktop installation, the following packages need to be installed in order to build the SDK:
 
-    bison flex libgmp-dev libncurses-dev libmpc-dev libmpfr-dev texinfo
+    bison flex libgmp-dev libncurses-dev libmpc-dev libmpfr-dev texinfo xzip lzip
 
 These packages can be installed via `apt-get install` or via the Ubuntu Software Center.
 
