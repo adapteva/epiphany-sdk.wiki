@@ -26,9 +26,6 @@ chmod +x download-toolchain.sh
 ./download-toolchain.sh --clone
 ```
 
-_Note:_ Currently, if you use the script, epiphany-libs will not be downloaded automatically. You will have to additionally perform 
-`git clone https://github.com/adapteva/epiphany-libs.git`
-
 Installing additional GCC modules
 ---------------------------------
 
