@@ -13,7 +13,7 @@ Also note: In some cases, the build system may not detect installed gmp, mpfr an
 
 You will also need to install the ARM/Linux cross toolchain package for OSX. For Macports the package name is:
 
- arm-none-linus-gnueabi-gcc
+    arm-none-linux-gnueabi-gcc
 
 ### Building the SDK
 Once the prerequisites have been installed, the SDK can be compiled and installed the same as with Linux, clone the source code as described in [[Downloading the SDK]] and building as described in [[Building the SDK]].
