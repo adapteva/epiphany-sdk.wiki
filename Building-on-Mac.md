@@ -11,6 +11,10 @@ Note: This may give an error message as bison is not installable via Homebrew. I
 
 Also note: In some cases, the build system may not detect installed gmp, mpfr and libmpc libraries. In this case it is often easier to download the libraries from ftp://gcc.gnu.org/pub/gcc/infrastructure/ (they are called `gmp-4.3.2.tar.bz2`, `mpfr-2.4.2.tar.bz2` and `mpc-0.8.1.tar.gz`), extracting them into either the `gcc` or `src` folder and renaming the directories to remove the version number (such that for example `src/mpfr/configure` exists).
 
+You will also need to install the ARM/Linux cross toolchain package for OSX. For Macports the package name is:
+
+ arm-none-linus-gnueabi-gcc
+
 ### Building the SDK
 Once the prerequisites have been installed, the SDK can be compiled and installed the same as with Linux, clone the source code as described in [[Downloading the SDK]] and building as described in [[Building the SDK]].
 
