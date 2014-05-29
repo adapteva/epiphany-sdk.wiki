@@ -21,6 +21,8 @@ up the process if you do not wish to check out the entire repository.
 Each platform has their own additional set of requirements and these can be
 found on their respective build pages.
 
+Additionally you will need an ARM/Linux cross toolchain for building ARM/Linux binaries from your development host. Details regarding the cross tools for various host platforms can also be found on the respective build pages. 
+
 Downloading the SDK
 -------------------
 
