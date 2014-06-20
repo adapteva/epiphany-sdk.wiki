@@ -1,5 +1,7 @@
 This page provides details regarding building the SDK under Mac OS X. It is intended to compliment the [[Building the SDK]] guide.
 
+**WARNING: As of Jun2 22nd, 2014, the arm-none-linux-gnueabi-gcc package available from MacPorts is broken and will not build. It does not appear that anyone is currently maintaining the arm-none-linux-gnueabi-gcc port. If anyone knows of a way around this - perhaps another arm cross toolchain for Mac OSX, please let us know!**
+
 ### Prerequisites
 Using the `port` command from [MacPorts](http://www.macports.org/) or the `brew` command from [Homebrew](http://mxcl.github.com/homebrew/), the required dependencies can be installed by installing the latest OSX Command Line Tools, and the following packages:
 
