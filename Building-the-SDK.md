@@ -33,7 +33,7 @@ mv INSTALL/* ../esdk.5.13.07.10/tools/e-gnu.armv7l/
 ```
 
 ### Building the SDK
-As before, simply running `build-sdk.sh` from the `${EPIPHANY_HOME}/sdk/` directory should do the trick. Make sure to set the `EPIPHANY_HOME` environment variable as outlined before.
+As before, simply running `install-sdk.sh` from the `${EPIPHANY_HOME}/sdk/` directory should do the trick.
 
 ### Adding the SDK to your PATH
 
@@ -41,8 +41,8 @@ As before, simply running `build-sdk.sh` from the `${EPIPHANY_HOME}/sdk/` direct
 export PATH=${EPIPHANY_HOME}/esdk.5.13.07.10/tools/e-gnu/bin/:$PATH
 ```
 
-After this, typing `epiphany-elf-gcc` should run Epiphany GCC.
+After this, typing `epiphany-elf-gcc --version` or `e-gcc --version` should run Epiphany GCC and dump the version information.
 
 ### Resolving issues building
 
-If the build has failed, the build log should be checked to see what has caused the error. Usually this is due to a tool not being installed, so please re-check that you have all the prerequisites installed (please visit the relevant page for your Operating System, [Linux](Building-on-Linux), [Windows](Building-on-Windows) and [OS X](Building-on-Mac), for more information). If needed, [the SDK forums](http://forums.parallella.org/viewforum.php?f=13) should be used for support and a bug submitted.
+If the build has failed, the build log should be checked to see what has caused the error. Usually this is due to a prerequisite package not being installed, so please re-check that you have all the prerequisites installed (please visit the relevant page for your Operating System, [Linux](Building-on-Linux), [Windows](Building-on-Windows) and [OS X](Building-on-Mac), for more information). If needed, [the SDK forums](http://forums.parallella.org/viewforum.php?f=13) should be used for support and a bug submitted.
