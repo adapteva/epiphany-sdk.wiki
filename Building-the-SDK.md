@@ -5,9 +5,9 @@ This page acts as a short guide on how to build the SDK using the provided build
 ### Checking out source
 Firstly, the source code of the SDK must be downloaded, as demonstrated in [[Downloading the SDK]].
 
-To simplify things(and because a later build script requires it), you should store the directory into which you downloaded the sources in a variable.
+To simplify things you should store the directory into which you downloaded the sources in a variable.
 
-`export EPIPHANY_HOME=/path/to/download_directory`
+`export EPIPHANY_BUILD_HOME=/path/to/download_directory`
 
 ### Installing Prerequisites
 Before building the SDK, please make sure you have the required prerequisites installed. These are listed separately for [Linux](Building on Linux), [Windows](Building on Windows) and [OS X](Building on Mac).
