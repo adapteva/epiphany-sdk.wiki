@@ -1,4 +1,4 @@
-First, you should create a directory for your build environment, for example `${HOME}/epiphany-sdk`. We will then extract the various parts of the SDK into this build environment, so that the final structure will look something like this:
+First, you should create a directory for your build environment, for example `${HOME}/epiphany-sdk`. These instructions will refer to this directory as EPIPHANY_BUILD_HOME. We will then extract the various parts of the SDK into this build environment, so that the final structure will look something like this:
 
 ```
 epiphany-sdk/
@@ -34,7 +34,7 @@ You will additionally need [GMP](http://gmplib.org/), [MPFR](http://mpfr.org/) a
 Download and extract these into your gcc directory, so that you get a directory structure like this:
 
 ```
-${EPIPHANY_HOME}/
+${EPIPHANY_BUILD_HOME}/
   gcc/
     mpc/
     mpfr/
@@ -42,6 +42,14 @@ ${EPIPHANY_HOME}/
 ```
 
 Direct download links(as of August 2013): [mpc](http://multiprecision.org/mpc/download/mpc-1.0.1.tar.gz) [mpfr](http://www.mpfr.org/mpfr-current/mpfr-3.1.2.tar.xz) [gmp](ftp://ftp.gmplib.org/pub/gmp-5.1.2/gmp-5.1.2.tar.lz)
+
+Downloading the sdk sources
+-----------------------------
+
+cd EPIPHANY_BUILD_HOME
+git clone https://github.com/adapteva/epiphany-sdk sdk
+
+This will clone the Epiphany SDK source tree in a directory named 'sdk'.
 
 Building/Installing
 -------------------
