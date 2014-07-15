@@ -13,7 +13,7 @@ To simplify things you should store the directory into which you downloaded the 
 Before building the SDK, please make sure you have the required prerequisites installed. These are listed separately for [Linux](Building on Linux), [Windows](Building on Windows) and [OS X](Building on Mac).
 
 ### Building the toolchain
-In most cases building the toolchain is a case of running the `build-toolchain.sh` script from the `${EPIPHANY_BUILD_HOME}/sdk/` directory and waiting for it to complete. This will attempt to install the toolchain into the `${EPIPHANY_HOME}/INSTALL` directory. This location can be overridden by specifying a custom installation directory via the `--install-dir` parameter as demonstrated below:
+In most cases building the toolchain is a case of running the `build-toolchain.sh` script from the `${EPIPHANY_BUILD_HOME}/sdk/` directory and waiting for it to complete. This will attempt to install the toolchain into the `${EPIPHANY_BUILD_HOME}/INSTALL` directory. This location can be overridden by specifying a custom installation directory via the `--install-dir` parameter as demonstrated below:
 
     ./build-toolchain.sh --install-dir /path/to/my/installation
 
@@ -26,10 +26,11 @@ Once begun, a successful build will end with the following message:
      **************************************************
 
 ### Installing the toolchain
-There should now be a `${EPIPHANY_BUILD_HOME}/esdk.{x.y.z}/tools/e-gnu.armv{x}` directory, if not create it manually and move your compiled toolchain to this directory, e.g.
+Create a directory named `${EPIPHANY_BUILD_HOME}/esdk.{x.y.z}/tools/e-gnu.armv{x}` and move your compiled toolchain to this directory, e.g.
 ```
-mkdir -p ../esdk.5.13.09.10/tools/e-gnu.armv7l/
-mv INSTALL/* ../esdk.5.13.09.10/tools/e-gnu.armv7l/
+cd $EPIPHANY_BUILD_HOME
+mkdir -p esdk.5.13.09.10/tools/e-gnu.armv7l/
+mv INSTALL/* ./esdk.5.13.09.10/tools/e-gnu.armv7l/
 ```
 
 ### Building the SDK
