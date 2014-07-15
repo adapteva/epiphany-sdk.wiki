@@ -28,8 +28,8 @@ Once begun, a successful build will end with the following message:
 ### Installing the toolchain
 There should now be a `${EPIPHANY_BUILD_HOME}/esdk.{x.y.z}/tools/e-gnu.armv{x}` directory, if not create it manually and move your compiled toolchain to this directory, e.g.
 ```
-mkdir -p ../esdk.5.13.07.10/tools/e-gnu.armv7l/
-mv INSTALL/* ../esdk.5.13.07.10/tools/e-gnu.armv7l/
+mkdir -p ../esdk.5.13.09.10/tools/e-gnu.armv7l/
+mv INSTALL/* ../esdk.5.13.09.10/tools/e-gnu.armv7l/
 ```
 
 ### Building the SDK
