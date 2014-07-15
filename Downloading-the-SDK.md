@@ -47,7 +47,7 @@ Downloading the sdk sources
 -----------------------------
 
 cd EPIPHANY_BUILD_HOME
-git clone https://github.com/adapteva/epiphany-sdk sdk
+<p>git clone https://github.com/adapteva/epiphany-sdk sdk</p>
 
 This will clone the Epiphany SDK source tree in a directory named 'sdk'.
 
