@@ -46,8 +46,10 @@ Direct download links(as of August 2013): [mpc](http://multiprecision.org/mpc/do
 Downloading the sdk sources
 -----------------------------
 
+```
 cd EPIPHANY_BUILD_HOME
-<p>git clone https://github.com/adapteva/epiphany-sdk sdk</p>
+git clone https://github.com/adapteva/epiphany-sdk sdk</p>
+```
 
 This will clone the Epiphany SDK source tree in a directory named 'sdk'.
 
