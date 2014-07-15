@@ -38,7 +38,7 @@ As before, simply running `install-sdk.sh` from the `${EPIPHANY_HOME}/sdk/` dire
 ### Adding the SDK to your PATH
 
 ```
-export PATH=${EPIPHANY_HOME}/esdk.5.13.09.10/tools/e-gnu/bin/:$PATH
+export PATH=${EPIPHANY_BUILD_HOME}/esdk.5.13.09.10/tools/e-gnu/bin/:$PATH
 ```
 
 After this, typing `epiphany-elf-gcc --version` or `e-gcc --version` should run Epiphany GCC and dump the version information.
