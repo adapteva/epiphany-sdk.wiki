@@ -47,7 +47,7 @@ Downloading the sdk sources
 -----------------------------
 
 ```
-cd EPIPHANY_BUILD_HOME
+cd $EPIPHANY_BUILD_HOME
 git clone https://github.com/adapteva/epiphany-sdk sdk
 ```
 
