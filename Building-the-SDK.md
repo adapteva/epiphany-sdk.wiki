@@ -9,7 +9,7 @@ To simplify things you should store the directory into which you downloaded the 
 
 `export EPIPHANY_BUILD_HOME=</path/to/download_directory>`
 
-Where </path/to/download_directory> is the absolute path to the directory containing the downloaded SDK tree.
+Where '</path/to/download_directory>' is the absolute path to the directory containing the downloaded SDK tree.
 
 ### Installing Prerequisites
 Before building the SDK, please make sure you have the required prerequisites installed. These are listed separately for [Linux](Building on Linux), [Windows](Building on Windows) and [OS X](Building on Mac).
