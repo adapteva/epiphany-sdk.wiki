@@ -36,7 +36,7 @@ mv INSTALL/* ./esdk.5.13.09.10/tools/e-gnu.armv7l/
 ```
 
 ### Building the SDK
-As before, simply running `install-sdk.sh` from the `${EPIPHANY_HOME}/sdk/` directory should do the trick. Note that the install-sdk.sh script assumes that the cross toolchain prefix is 'arm-linux-gnueabihf-'. If you are using a different cross toolchain you will need to edit the install-sdk.sh script and change the value of CROSS_PREFIX appropriately for the arm toolchain that is installed.
+As before, simply running `install-sdk.sh` from the `${EPIPHANY_BUILD_HOME}/sdk/` directory should do the trick. Note that the install-sdk.sh script assumes that the cross toolchain prefix is 'arm-linux-gnueabihf-'. If you are using a different cross toolchain you will need to edit the install-sdk.sh script and change the value of CROSS_PREFIX appropriately for the arm toolchain that is installed.
 
 ### Adding the SDK to your PATH
 
