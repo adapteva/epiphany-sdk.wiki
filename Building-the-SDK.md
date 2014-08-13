@@ -16,7 +16,7 @@ Where '/path/to/download_directory' is the absolute path to the directory contai
 ### Installing Prerequisites
 Before building the SDK, please make sure you have the required prerequisites installed. These are listed separately for [Linux](Building on Linux), [Windows](Building on Windows) and [OS X](Building on Mac).
 
-### Building the toolchain 
+### Building the SDK
 To build the SDK use the build-epiphany-sdk.sh script.
 ```
 cd $EPIPHANY_BUILD_HOME
