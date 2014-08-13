@@ -7,7 +7,9 @@ Firstly, the source code of the SDK must be downloaded, as demonstrated in [[Dow
 
 To simplify things you should store the directory into which you downloaded the sources in a variable.
 
+```
 export EPIPHANY_BUILD_HOME="/path/to/download_directory"
+```
 
 Where '/path/to/download_directory' is the absolute path to the directory containing the downloaded SDK tree.
 
