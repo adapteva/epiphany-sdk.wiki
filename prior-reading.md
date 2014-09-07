@@ -1,0 +1,4 @@
+Before starting, make sure you are familiar with the following concepts.
+* [Command line interfaces](http://en.wikipedia.org/wiki/Command-line_interface). Depending on your development platform you may specifically be using [dash](http://en.wikipedia.org/wiki/Almquist_shell), [bash](http://en.wikipedia.org/wiki/Bash_%28Unix_shell%29), [sh](http://en.wikipedia.org/wiki/Bourne_shell), [csh](http://en.wikipedia.org/wiki/C_shell) or [tcsh](http://en.wikipedia.org/wiki/Tcsh). The Parallella itself uses dash.
+* [Git](http://en.wikipedia.org/wiki/Git_%28software%29), which is used to manage the different versions of the software.
+* [GCC](http://en.wikipedia.org/wiki/GNU_Compiler_Collection), the GNU Compiler Collection, which is used to compile your programs, written in C or C++, to run on Parallella.
