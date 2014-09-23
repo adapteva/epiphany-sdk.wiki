@@ -4,7 +4,7 @@ This page holds documentation relating to how to check out, build, develop and u
 
 The tool chain offers two new features
 
-1. [[software caching]] is a new feature to fit larger programs into each core's memory.
+1. [[Software caching]] is a new feature to fit larger programs into each core's memory.
 
 2. The [[GNU debugger]] (GDB) now uses a single port for its target, with each core appearing as a thread.
 
