@@ -23,22 +23,28 @@ unzip 2014.08.rc.zip
 mv epiphany-sdk-2014.08.rc sdk
 ```
 
-Then change to the sdk directory, and use the `download-toolchain.sh` script to download all the components of the tool chain.
+Downloading the tool chain components
+-------------------------------------
+
+By default the SDK build script will do this for you. However if you wish to do it manually, this is how.
+
+Change to the `sdk` directory, and use the `download-toolchain.sh` script to download all the components of the tool chain.
 
 ```Shell
 cd sdk
 ```
 
-To use git to clone the various components use
+There are two possible mechanisms to get the toolchain components. The default downloads zipped up versions of each component:
 
-```Shell
-./download-toolchain.sh --clone
-```
-
-Or to use zipped up versions of each component use:
+You can clone the repositories, or you can download zipped up versions. To use git to clone the various components use
 
 ```Shell
 ./download-toolchain.sh
+```
+However if you want to experiment with changing the tool chain, you may prefer to clone the repositories instead. You can do this with:
+
+```Shell
+./download-toolchain.sh --clone
 ```
 
 There are a large number of options to the `download-toolchain.sh` script. You can get a short summary with:
@@ -48,12 +54,6 @@ There are a large number of options to the `download-toolchain.sh` script. You c
 ```
 
 For fuller details see the [[download script]] page.
-
-```
-********************************************************
-* Work in progress. More edits needed after this point *
-* which is just a copy of the standard instructons.    *
-********************************************************
 
 Building the SDK
 ----------------
