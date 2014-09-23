@@ -1,5 +1,16 @@
 This page holds documentation relating to how to check out, build, develop and use the Epiphany SDK release 2014.08.
 
+## New features in this release
+
+The tool chain offers two new features
+
+1. [[software caching]] is a new feature to fit larger programs into each core's memory.
+
+2. The [[GNU debugger]] (GDB) now uses a single port for its target, with each core appearing as a thread.
+
+The epiphany libraries have been tidied up, so it is no longer necessary to run the e-server as superuser.
+The scripts for building the SDK have been extended to try to resolve common issues identified.
+
 ## Common requirements for all SDK versions
 
 Before starting, some [[prior reading]] should ensure you are familiar with the core technologies in developing code for Parallella.
