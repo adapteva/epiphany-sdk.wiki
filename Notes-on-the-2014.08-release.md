@@ -74,6 +74,8 @@ There are a large number of options to the `download-toolchain.sh` script. You c
 
 For fuller details see the [[download script]] page.
 
+**Note.** For a Canadian Cross compiler, you will need _ncurses_ for ARM. At present the `download-toolchain.sh` script does not install this.  You will need to either build this yourself by hand, or you can install the sources into a `ncurses` directory under the `gcc-infrastructure` directory, and it will be built as part of the tool chain. This is a known issue in the 2014.08 release, which will be resolved in future.
+
 To build the toolchain, you will need to have C and C++ cross-compiler toolchains for ARM installed on your Linux platform. The details vary from platform to platform, but for a modern Ubuntu, you can achieve this with:
 
 ```Shell
