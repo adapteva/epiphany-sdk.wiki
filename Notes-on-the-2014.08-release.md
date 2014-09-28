@@ -34,12 +34,20 @@ unzip 2014.08.rc.zip
 mv epiphany-sdk-2014.08.rc sdk
 ```
 
-Downloading the tool chain components
--------------------------------------
+Building the GNU tool chain separately
+--------------------------------------
 
-By default the SDK build script will do this for you. However if you wish to do it manually, this is how.
+By default the SDK build script will download and buld the tool chain for you. However the GNU tool chain is quite slow (several hours) to build on the ARM processor of the Parallella board, because it does a lot of file I/O (SD cards are relatively slow), and GCC really benefits from building in parallel with much more memory than is available with the ARM processor.
 
-Change to the `sdk` directory, and use the `download-toolchain.sh` script to download all the components of the tool chain.
+The alternative is to build the compiler on a standard Linux PC and copy it across to Parallella. This can reduce the compile time to a few minutes on a modern large processor. Such a build is known as _Canadian Cross_ build. It builds a compiler on one machine (the PC), to run on a second machine (the ARM processor on Parallella) where it will generate code for a third machine (the Epiphany chip). To avoid confusion, these are known as respectively the _build_ machine, the _host_ machine and the _target_ machine_.
+
+On your PC, checkout the SDK repository as above:
+
+```Shell
+git clone https://github.com/adapteva/epiphany-sdk sdk
+```
+
+Then change to the `sdk` directory, and use the `download-toolchain.sh` script to download all the components of the tool chain.
 
 ```Shell
 cd sdk
@@ -65,6 +73,72 @@ There are a large number of options to the `download-toolchain.sh` script. You c
 ```
 
 For fuller details see the [[download script]] page.
+
+To build the toolchain, you will need to have C and C++ cross-compiler toolchains for ARM installed on your Linux platform. The details vary from platform to platform, but for a modern Ubuntu, you can achieve this with:
+
+```Shell
+sudo apt-get install gcc-4.8-arm-linux-gnueabihf
+sudo apt-get install g++-4.8-arm-linux-gnueabihf
+```
+
+You can then run `arm-linux-gnueabi-gcc` and `arm-linux-gnueabi-g++` to compile C and C++ programs on your PC, but generated code for an ARM Linux system.
+
+To build the tool chain, you then run
+
+```Shell
+./build-toolchain.sh --host arm-linux-gnueabi
+```
+
+This actually builds two tool chains. First a minimal Epiphany tool chain to run on your PC, needed to create the libraries for Epiphany. Then a full Epiphany tool chain to run on the Parallella ARM system. It is this latter tool chain you will copy across to Parallella.
+
+The default installation locations, as per the Parallella programming manual are:
+
+```
+/opt/adapteva/esdk.2014.08/tools/e-gnu.x86_64
+```
+
+for the minimal Epiphany tool chain to run on the PC, and
+
+```
+/opt/adapteva/esdk.2014.08/tools/e-gnu.armv7l
+```
+
+for the full Epiphany tool chain to run on the Parallella ARM system.  Symbolic links are set up, so the host tool chain will also appear as:
+
+```
+/opt/adapteva/esdk/tools/e-gnu
+```
+
+
+If you do not have write access to `/opt/adapteva`, you can specify alternative locations, for example
+
+```Shell
+./build-toolchain.sh --host arm-linux-gnueabi --install-dir-host ${HOME}/e-gnu.armv7l \
+    --install-dir-build ${HOME}/e-gnu.x86_64
+```
+
+Once the tool chain has built, it can be copied to the Parallella using standard operating system commands. For example, a Parallella board which appears on the network as `melchior` could be copied
+
+```Shell
+scp -r /opt/adapteva/esdk/tools/e-gnu melchior:/opt/adapteva/esdk/tools
+```
+
+(substitute the actual install directory of the host tool chain if you have changed that)
+
+Once this done, you can run the script to build the SDK on Parallella (see below), but first ensure your PATH includes the epiphany tools, and set the `EPIPHANY_BUILD_TOOLCHAIN` environment variable to `no`:
+
+```Shell
+PATH=opt/adapteva/esdk/tools/e-gnu/bin:$PATH
+export EPIPHANY_BUILD_TOOLCHAIN="no"
+```
+
+The `build-toolchain.sh` script includes numerous options to control the build process. You can find out about them with
+
+```Shell
+./build-toolchain.sh --help
+```
+
+and there is commenting explaining what they do at the top of the file itself.
 
 Building the SDK
 ----------------
