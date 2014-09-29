@@ -88,7 +88,7 @@ You can then run `arm-linux-gnueabi-gcc` and `arm-linux-gnueabi-g++` to compile 
 To build the tool chain, you then run
 
 ```Shell
-./build-toolchain.sh --host arm-linux-gnueabi
+./build-toolchain.sh --host arm-linux-gnueabihf
 ```
 
 This actually builds two tool chains. First a minimal Epiphany tool chain to run on your PC, needed to create the libraries for Epiphany. Then a full Epiphany tool chain to run on the Parallella ARM system. It is this latter tool chain you will copy across to Parallella.
