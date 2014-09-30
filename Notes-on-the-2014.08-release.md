@@ -17,6 +17,76 @@ Before starting, some [[prior reading]] should ensure you are familiar with the 
 
 You should also make sure you meet the [[general requirements]] for any system you will be using to develop code for Parallella (and the Parallella itself is perfectly suitable as a code development system).
 
+### Requirements specific to the 2014.08 release
+
+This release will only work with a very new Linux kernel, which includes the new Epiphany drivers. At present you need to build from source. The source for the Parallella linux kernel is at https://github.com/parallella/parallella-linux and can be cloned from:
+
+```shell
+git clone git@github.com:parallella/parallella-linux.git
+```
+
+**Note.** This is already cloned as part of the SDK build script, after which it will be found in the SDK directory. There is no need to clone it again!
+
+The default `main` branch is the correct one to use. If necessary do a checkout of this branch
+
+```shell
+cd parallella-linux
+git checkout main
+```
+
+The kernel is big, and for speed, it is wise to build it on a PC using an ARM cross-compiler, rather than on the Parallella. You will need _mkimage_ to create the uBoot image. On a recent Ubuntu system this can be installed with:
+
+```shell
+sudo apt-get install u-boot-tools
+```
+
+To build the kernel, use the following commands (based on https://github.com/parallella/parallella-bin/blob/master/README.md).
+
+```shell
+export ARCH=arm
+export CROSS_COMPILE=arm-linux-gnueabihf-
+export PATH=:$PATH
+make ARCH=arm parallella_defconfig
+make ARCH=arm LOADADDR=0x8000 uImage
+```
+
+**Note.** `arm-linux-gnueabihf-` is the correct cross-compile prefix to use on a recent Ubuntu system, but you should substitute the prefix of the ARM cross-compiler installed on your system.
+
+You will also need a new device tree. The instructions on `parallella-bin` are not suitable. Instead use
+
+```shell
+scripts/dtc/dtc -I dts -O dtb -o arch/arm/boot/zynq-parallella1-hdmi.dtb arch/arm/boot/dts/zynq-parallella1-hdmi.dts
+```
+
+for a system with HDMI enabled, or
+
+```shell
+scripts/dtc/dtc -I dts -O dtb -o arch/arm/boot/zynq-parallella1-headless.dtb arch/arm/boot/dts/zynq-parallella1-headless.dts
+```
+
+for a headless system.
+
+You now need to copy these into the boot partition of your SD card. Remove it from your Parallella system and mount it on your PC. You should see two partitions appear (use the `df` command) one will be installed as the BOOT subdirectory. On Ubuntu this will be typically mounted on `/run/media/<username>/BOOT/`. You should copy the kernel image and device tree across, for example for if you are logged in as user _myname_:
+
+```shell
+cp arch/arm/boot/zynq-parallella1-hdmi.dtb /run/media/myname/BOOT/devicetree.dtb
+cp arch/arm/boot/uImage /run/media/myname/BOOT/uImage
+```
+
+(substitute the `zynq-parallella1-headless.dtb` if you are building a headless system)
+
+You can now replace your SD card in the Parallella and reboot. There is one more change needed before the system can work - an update to the udev rules for the new device. To do this create a new file `/etc/udev/rules.d/90-epiphany-device.rules` with the following contents:
+
+```shell
+################################################
+##/etc/udev/rules.d/90-epiphany-device.rules
+
+# Set appropriate permissions on the epiphany device node
+KERNEL=="epiphany", MODE="0666"
+```
+
+One more reboot and your system will upgraded ready to run the new tools.
+
 Downloading the SDK
 -------------------
 
@@ -73,8 +143,6 @@ There are a large number of options to the `download-toolchain.sh` script. You c
 ```
 
 For fuller details see the [[download script]] page.
-
-**Note.** For a Canadian Cross compiler, you will need _ncurses_ for ARM. At present the `download-toolchain.sh` script does not install this.  You will need to either build this yourself by hand, or you can install the sources into a `ncurses` directory under the `gcc-infrastructure` directory, and it will be built as part of the tool chain. This is a known issue in the 2014.08 release, which will be resolved in future.
 
 To build the toolchain, you will need to have C and C++ cross-compiler toolchains for ARM installed on your Linux platform. The details vary from platform to platform, but for a modern Ubuntu, you can achieve this with:
 
