@@ -123,6 +123,12 @@ Then change to the `sdk` directory, and use the `download-toolchain.sh` script t
 cd sdk
 ```
 
+It might be necessary to checkout the `2014.08.rc` branch.
+
+```Shell
+git checkout 2014.08.rc
+```
+
 There are two possible mechanisms to get the toolchain components. The default downloads zipped up versions of each component:
 
 You can clone the repositories, or you can download zipped up versions. To use git to clone the various components use
