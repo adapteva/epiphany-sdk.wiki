@@ -123,9 +123,7 @@ Transfer rate: 159 KB/sec, 151 bytes/write.
 
 There is a slight problem with modeling Parallella cores as threads. Standard threads share a single address space. This is largely for Parallella, except that each cores bottom 1MB of address space is local to that core. There are multiple instances of a program, not one shared image.
 
-This means that GDB breakpoints, which should apply to all threads will not behave as expected, if the address is in local memory. This typically means that you will need to set the breakpoint explicitly on each thread to which it applies, and use the fully qualified address.
-
-We're working on making this easier in the longer term. But it requires major work to fool GDB. The current recommended approach is tedious, but scripting can help, and the semantics are clear.
+This means that GDB breakpoints, which should apply to all threads will not behave as expected, if the address is in local memory. The e-server solves this my silently setting a breakpoint on all threads whenever a breakpoint is requested.
 
 ## Feedback
 
