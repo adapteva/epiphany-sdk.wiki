@@ -2,6 +2,42 @@ This page acts as a short guide on how to build the SDK using the provided build
 
 **Please note:** Your source directory, build and work directories must not have spaces in their names. This is due to a limitation of the GNU Autotools.
 
+
+***
+
+
+### Installing Prerequisites
+Before building the SDK, please make sure you have the required prerequisites installed. These are listed separately for [Linux](Building on Linux), [Windows](Building on Windows) and [OS X](Building on Mac).
+
+
+***
+
+
+### The short version
+#### Download the SDK build scripts
+
+    mkdir buildroot && cd buildroot
+    git clone --branch 2014.11 https://github.com/adapteva/epiphany-sdk.git sdk
+
+#### Cross compiling for ARM
+
+    ./sdk/build-epiphany-sdk.sh -C a armv7l -c arm-linux-gnueabihf-
+
+You might need to adjust `arm-linux-gnueabihf-` to match your cross compiler. Please notice the trailing dash.
+
+#### Building for Intel x86_64 (on x86_64)
+
+    ./sdk/build-epiphany-sdk.sh -C -a x86_64
+
+#### Building on the Parallella
+
+    ./sdk/build-epiphany-sdk.sh -C -a armv7l
+
+Building on the Parallella is slow and can take several hours. This depends a lot on your uSD-card.
+
+***
+
+
 ### Checking out source
 Firstly, the source code of the SDK must be downloaded, as demonstrated in [[Downloading the SDK]].
 
@@ -13,8 +49,6 @@ export EPIPHANY_BUILD_HOME="/path/to/download_directory"
 
 Where '/path/to/download_directory' is the absolute path to the directory containing the downloaded SDK tree.
 
-### Installing Prerequisites
-Before building the SDK, please make sure you have the required prerequisites installed. These are listed separately for [Linux](Building on Linux), [Windows](Building on Windows) and [OS X](Building on Mac).
 
 ### Building the SDK
 To build the SDK use the build-epiphany-sdk.sh script.
