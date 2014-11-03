@@ -1,6 +1,6 @@
 * [[Home]]
 * [Prior reading](prior-reading)
-* [[Notes on the-2014.11 release]]
+* [[Notes on the 2014.11 release]]
   * [[Software caching]]
   * [[GNU debugger]]
 * [[Building the SDK]]
