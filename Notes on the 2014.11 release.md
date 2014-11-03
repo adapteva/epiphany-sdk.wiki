@@ -1,4 +1,4 @@
-This page holds documentation relating to how to check out, build, develop and use the Epiphany SDK release 2014.08.
+This page holds documentation relating to how to check out, build, develop and use the Epiphany SDK release 2014.11.
 
 ## New features in this release
 
@@ -8,8 +8,13 @@ The tool chain offers two new features
 
 2. The [[GNU debugger]] (GDB) now uses a single port for its target, with each core appearing as a thread.
 
-The epiphany libraries have been tidied up, so it is no longer necessary to run the e-server as superuser.
+3. The epiphany libraries have been tidied up, so it is no longer necessary to run the e-server as superuser.
 The scripts for building the SDK have been extended to try to resolve common issues identified.
+
+4. [[e-shm]]: Makes it easier to share memory between the host and Epiphany programs. See
+https://github.com/adapteva/epiphany-examples/tree/2014.11/apps/shm_test
+
+5. [[e-sim]]: An experimental Epiphany multicore simulator. It is only included in the x86_64 SDK.
 
 ## Common requirements for all SDK versions
 
@@ -17,7 +22,7 @@ Before starting, some [[prior reading]] should ensure you are familiar with the 
 
 You should also make sure you meet the [[general requirements]] for any system you will be using to develop code for Parallella (and the Parallella itself is perfectly suitable as a code development system).
 
-### Requirements specific to the 2014.08 release
+### Requirements specific to the 2014.11 release
 
 This release will only work with a very new Linux kernel, which includes the new Epiphany drivers. At present you need to build from source. The source for the Parallella linux kernel is at https://github.com/parallella/parallella-linux and can be cloned from:
 
@@ -93,15 +98,15 @@ Downloading the SDK
 The SDK is held in several repositories for its various components, which need to be downloaded into various directories.  The main repository, containing all the build scripts is this one.  If you have [git](http://git-scm.com) installed you can clone this repository using:
 
 ```Shell
-git clone https://github.com/adapteva/epiphany-sdk sdk
+git clone https://github.com/adapteva/epiphany-sdk --branch 2014.11 sdk 
 ```
 
 Alternatively you can download an unpack a zipped up version of the repository:
 
 ```Shell
-wget https://github.com/adapteva/epiphany-sdk/archive/2014.08.rc.zip
-unzip 2014.08.rc.zip
-mv epiphany-sdk-2014.08.rc sdk
+wget https://github.com/adapteva/epiphany-sdk/archive/2014.11.zip
+unzip 2014.11.zip
+mv epiphany-sdk-2014.11 sdk
 ```
 
 Building the GNU tool chain separately
@@ -114,7 +119,7 @@ The alternative is to build the compiler on a standard Linux PC and copy it acro
 On your PC, checkout the SDK repository as above:
 
 ```Shell
-git clone https://github.com/adapteva/epiphany-sdk sdk
+git clone https://github.com/adapteva/epiphany-sdk sdk --branch 2014.11
 ```
 
 Then change to the `sdk` directory, and use the `download-toolchain.sh` script to download all the components of the tool chain.
@@ -123,10 +128,10 @@ Then change to the `sdk` directory, and use the `download-toolchain.sh` script t
 cd sdk
 ```
 
-It might be necessary to checkout the `2014.08.rc` branch.
+It might be necessary to checkout the `2014.11` branch.
 
 ```Shell
-git checkout 2014.08.rc
+git checkout 2014.11
 ```
 
 There are two possible mechanisms to get the toolchain components. The default downloads zipped up versions of each component:
