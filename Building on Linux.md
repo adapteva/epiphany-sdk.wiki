@@ -1,11 +1,15 @@
 This page provides details regarding building the SDK under Linux. It is intended to complement the [[Building the SDK]] guide.
 
-The build script has been sucessfully tested under Debian 6.0, Fedora 17 and Ubuntu 12.10.
+The build script has been sucessfully tested under Debian 6.0, Ubuntu 12.10, and Ubuntu 14.04.
 
 **Warning:** The builds are currently confirmed to be broken with very recent development tools(e.g. latest Arch Linux). In a worst case scenario, you can run Debian 6 in a virtual machine to perform the build, this is confirmed to work.
 
-### Debian
-With a standard Debian Desktop installation, the following packages need to be installed in order to build the SDK:
+
+***
+
+
+### Debian / Ubuntu
+With a standard Debian Desktop or Ubuntu installation, the following packages need to be installed in order to build the SDK:
 
     bison flex libgmp3-dev libncurses-dev libmpc-dev libmpfr-dev texinfo xzip lzip
 
@@ -13,18 +17,11 @@ The ARM/Linux cross toolchain can be installed from the following packages:
 
      gcc-arm-linux-gnueabihf g++-arm-linux-gnueabihf
 
-These packages can be installed via `apt-get install` or via the Synaptic Package Manager.
+These packages can be installed via `apt-get install`, the Synaptic Package Manager, or the Ubuntu Software Center.
 
-### Ubuntu
-With a standard Ubuntu Desktop installation, the following packages need to be installed in order to build the SDK:
 
-    bison flex libgmp-dev libncurses-dev libmpc-dev libmpfr-dev texinfo xzip lzip
 
-The ARM/Linux cross toolchain can be installed from the following packages:
-
-     gcc-arm-linux-gnueabihf g++-arm-linux-gnueabihf
-
-These packages can be installed via `apt-get install` or via the Ubuntu Software Center.
+***
 
 
 ### Fedora
@@ -42,6 +39,10 @@ The Fedora *softfloat* ARM/Linux cross toolchain can be installed from the follo
     gcc-arm-linux-gnu g++-arm-linux-gnu
 
 These packages can be install via `yum install` or via Add/Remove Software which is found under Applications.
+
+
+
+***
 
 
 ### Other distributions
