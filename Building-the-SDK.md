@@ -21,9 +21,9 @@ Before building the SDK, please make sure you have the required prerequisites in
 
 #### Cross compiling for ARM
 
-    ./sdk/build-epiphany-sdk.sh -C -a armv7l -c arm-linux-gnueabihf-
+    ./sdk/build-epiphany-sdk.sh -C -a armv7l -c arm-linux-gnueabihf
 
-You might need to adjust `arm-linux-gnueabihf-` to match your cross compiler. Please notice the trailing dash.
+You might need to adjust `arm-linux-gnueabihf-` to match your cross compiler.
 
 #### Building for Intel x86_64 (on x86_64)
 
