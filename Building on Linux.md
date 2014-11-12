@@ -11,7 +11,7 @@ The build script has been sucessfully tested under Debian 6.0, Ubuntu 12.10, and
 ### Debian / Ubuntu
 With a standard Debian Desktop or Ubuntu installation, the following packages need to be installed in order to build the SDK:
 
-    bison flex libgmp3-dev libncurses-dev libmpc-dev libmpfr-dev texinfo xzip lzip zip
+    build-essential git bison flex libgmp3-dev libncurses-dev libmpc-dev libmpfr-dev texinfo xzip lzip zip
 
 The ARM/Linux cross toolchain can be installed from the following packages:
 
