@@ -11,7 +11,7 @@ The build script has been sucessfully tested under Debian 6.0, Ubuntu 12.10, and
 ### Debian / Ubuntu
 With a standard Debian Desktop or Ubuntu installation, the following packages need to be installed in order to build the SDK:
 
-    bison flex libgmp3-dev libncurses-dev libmpc-dev libmpfr-dev texinfo xzip lzip
+    bison flex libgmp3-dev libncurses-dev libmpc-dev libmpfr-dev texinfo xzip lzip zip
 
 The ARM/Linux cross toolchain can be installed from the following packages:
 
@@ -27,7 +27,7 @@ These packages can be installed via `apt-get install`, the Synaptic Package Mana
 ### Fedora
 With a standard Fedora Desktop install, these are instead named:
 
-    bison flex gcc gmp-devel libmpc-devel ncurses-devel mpfr-devel texinfo xzip lzip
+    bison flex gcc gmp-devel libmpc-devel ncurses-devel mpfr-devel texinfo xzip lzip zip
 
 The default ARM/Linux cross toolchain that is available on Fedora uses the softfloat ABI. Therefore it **cannot** be used with the Parallella Linux distribution (Linaro Nano). If you want to compile binaries for Linaro Nano on Fedora we recommend that you download a stable toolchain from Linaro here:
 
