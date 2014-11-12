@@ -14,6 +14,8 @@ Before building the SDK, please make sure you have the required prerequisites in
 
 
 ### The short version
+This section instructs how to build the latest stable SDK release. It assumes the [prerequisites](#installing-prerequisites) are already installed. The process requires at least 9 GB available disk space.
+
 #### Download the SDK build scripts
 
     mkdir buildroot && cd buildroot
@@ -21,17 +23,17 @@ Before building the SDK, please make sure you have the required prerequisites in
 
 #### Cross compiling for ARM
 
-    ./sdk/build-epiphany-sdk.sh -C -a armv7l -c arm-linux-gnueabihf
+    ./sdk/build-epiphany-sdk.sh -C -R -a armv7l -c arm-linux-gnueabihf
 
 You might need to adjust `arm-linux-gnueabihf` to match your cross compiler.
 
 #### Building for Intel x86_64 (on x86_64)
 
-    ./sdk/build-epiphany-sdk.sh -C -a x86_64
+    ./sdk/build-epiphany-sdk.sh -C -R -a x86_64
 
 #### Building on the Parallella
 
-    ./sdk/build-epiphany-sdk.sh -C -a armv7l
+    ./sdk/build-epiphany-sdk.sh -C -R -a armv7l
 
 Building on the Parallella is slow and can take several hours. This depends a lot on your uSD-card.
 
