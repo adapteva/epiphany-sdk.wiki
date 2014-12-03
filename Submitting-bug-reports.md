@@ -1,4 +1,4 @@
-If you think you have found a bug in the SDK (something doesn't behave or react in the correct way), you should submit a bug report for it to the tracker which can be found [here](https://github.com/parallella/epiphany-sdk/issues).
+If you think you have found a bug in the SDK (something doesn't behave or react in the correct way), you should submit a bug report for it to the tracker which can be found [here](https://github.com/adapteva/epiphany-sdk/issues).
 
 **Note unlike bugzilla, you cannot directly upload code to bugs, please also read the Attaching Code/Logs/etc. section for more on how to do this**
 
