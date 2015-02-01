@@ -19,7 +19,7 @@ This section instructs how to build the latest stable SDK release. It assumes th
 #### Download the SDK build scripts
 
     mkdir buildroot && cd buildroot
-    git clone --branch 2014.11 https://github.com/adapteva/epiphany-sdk.git sdk
+    git clone --branch 2015.1 https://github.com/adapteva/epiphany-sdk.git sdk
 
 #### Cross compiling for ARM
 
