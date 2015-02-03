@@ -33,7 +33,7 @@ Building the SDK
 
 The toolchain and SDK are built in several steps, as described in [[Building the SDK]].
 
-More detailed information regarding how to build on [[Linux|Building on Linux]], [[Mac|Building on Mac]] and [[Windows|Building on Windows]] can be found on their respective pages.
+More detailed information regarding how to build on [[Linux|Building on Linux]], [[Mac|Building on Mac]] and [[Windows|Building on Windows]] can be found on the respective operating system pages.
 
 Troubleshooting, Bug Reporting and Development.
 -----------------------------------------------
