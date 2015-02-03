@@ -2,7 +2,7 @@ This page provides details regarding building the SDK under Linux. It is intende
 
 The build script has been sucessfully tested under Debian 6.0, Ubuntu 12.10, and Ubuntu 14.04.
 
-**Warning:** The builds are currently confirmed to be broken with very recent development tools(e.g. latest Arch Linux). In a worst case scenario, you can run Debian 6 in a virtual machine to perform the build, this is confirmed to work.
+**Warning:** The builds are currently confirmed to be broken with very recent development tools (e.g. latest Arch Linux). In a worst case scenario, you can run Debian 6 in a virtual machine to perform the build, this is confirmed to work.
 
 
 ***
