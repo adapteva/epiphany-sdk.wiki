@@ -2,21 +2,18 @@ This page acts as a short guide on how to build the SDK using the provided build
 
 **Please note:** Your source directory, build and work directories must not have spaces in their names. This is due to a limitation of the GNU Autotools.
 
-
 ***
-
 
 ### Installing Prerequisites
 Before building the SDK, please make sure you have the required prerequisites installed. These are listed separately for [Linux](Building on Linux), [Windows](Building on Windows) and [OS X](Building on Mac).
 
-
 ***
-
 
 ### The short version
 This section instructs how to build the latest stable SDK release. It assumes the [prerequisites](#installing-prerequisites) are already installed. The process requires at least 9 GB available disk space.
 
 #### Download the SDK build scripts
+This is a repeat of the process explained in [[Downloading the SDK]], made specific to the current 2015.1 branch.
 
     mkdir buildroot && cd buildroot
     git clone --branch 2015.1 https://github.com/adapteva/epiphany-sdk.git sdk
