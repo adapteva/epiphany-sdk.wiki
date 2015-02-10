@@ -36,7 +36,6 @@ Building on the Parallella is slow and can take several hours. This depends a lo
 
 ***
 
-
 ### Checking out source
 Firstly, the source code of the SDK must be downloaded, as demonstrated in [[Downloading the SDK]].
 
@@ -47,7 +46,6 @@ export EPIPHANY_BUILD_HOME="/path/to/download_directory"
 ```
 
 Where '/path/to/download_directory' is the absolute path to the directory containing the downloaded SDK tree.
-
 
 ### Building the SDK
 To build the SDK use the build-epiphany-sdk.sh script.
@@ -66,8 +64,10 @@ Once begun, a successful build will end with the following message:
 ### Adding the SDK to your PATH
 
 ```
-export PATH=${EPIPHANY_BUILD_HOME}/esdk.5.13.09.10/tools/e-gnu/bin/:$PATH
+export PATH=${EPIPHANY_BUILD_HOME}/esdk/tools/e-gnu/bin:$PATH
 ```
+
+Note that esdk is normally a symbolic link to the current esdk (e.g. esdk.2015.1), and e-gnu is also normally a symbolic link (to e.g. e-gnu.armv7l).
 
 After this, typing `epiphany-elf-gcc --version` or `e-gcc --version` should run Epiphany GCC and dump the version information.
 
