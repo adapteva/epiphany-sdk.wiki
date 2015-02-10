@@ -15,7 +15,7 @@ The ARM/Linux cross-toolchain can be installed from the following packages:
 
      gcc-arm-linux-gnueabihf g++-arm-linux-gnueabihf
 
-These packages can be installed via `apt-get install`, the Synaptic Package Manager, or the Ubuntu Software Center.
+These packages can be installed via `apt-get install`, the Synaptic Package Manager, or the Ubuntu Software Center (US) or Centre (everywhere else).
 
 ***
 
