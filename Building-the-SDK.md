@@ -1,6 +1,6 @@
 This page acts as a short guide on how to build the SDK using the provided build scripts.
 
-**Please note:** Your source directory, build and work directories must not have spaces in their names. This is due to a limitation of the GNU Autotools.
+**Please note:** Your source directory, build and work directories _must not have spaces in their names_. This is due to a limitation of the GNU Autotools.
 
 ***
 
