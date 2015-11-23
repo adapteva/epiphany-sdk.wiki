@@ -36,14 +36,22 @@ add `-C` to do a clean build
 
 `-h` will list available options.
 
-## Setting up paths
+## Installing on Parallella
 
+After building:
+
+* copy `esdk.master` to `/opt/adapteva` on your Parallella board.
+
+* Add a symlink in `/opt/adapteva`  
+`cd /opt/adapteva && ln -sf esdk.master esdk`
+
+## Setting up paths (on Parallella)
+
+Add this to .bashrc
 ```
-export EPIPHANY_HOME=/path/to/buildroot/esdk
+export EPIPHANY_HOME=/opt/adapteva/esdk
 source $EPIPHANY_HOME/setup.sh
 ```
-Add this to your .bashrc if you don't want to type this every time you open a terminal.
-
 
 ## Force regeneration of unified source tree
 We use a unified source tree w/ symlinks to all components. If a file is added to one of the repos a corresponding symlink needs to be added to the unified tree. The easiest way to accomplish that is to just delete the directory. The next time the build script is invoked the tree will be regenerated (takes ~2 minutes extra).
