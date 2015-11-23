@@ -9,7 +9,7 @@ sudo apt-get install gcc-arm-linux-gnueabihf g++-arm-linux-gnueabihf
 ## Optional (?)
 Taken from wiki, likely outdated and unnecessary  
 ```
-sudo apt-getlibgmp3-dev libncurses-dev libmpc-dev libmpfr-dev xzip lzip zip
+sudo apt-get libgmp3-dev libncurses-dev libmpc-dev libmpfr-dev xzip lzip zip
 ```
 
 ## Install ccache
