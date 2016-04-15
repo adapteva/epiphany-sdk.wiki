@@ -1,5 +1,6 @@
 * [[Home]]
 * [Prior reading](prior-reading)
+* [eSDK 2016.3 Release Notes](https://github.com/parallella/pubuntu/releases/tag/pubuntu-15.04-esdk-2016.3)
 * [[eSDK 2015.1 Release Notes]]
 * [[Notes on the 2014.11 release]]
   * [[Software caching]]
