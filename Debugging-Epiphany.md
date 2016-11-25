@@ -24,10 +24,12 @@ $ epiphany-elf-gdb e_prime.elf
 (gdb) info os processes
 (gdb) attach 1 # 1 is the default process
 (gdb)interrupt -a
-info threads
-thread 7
-bt
-b is_prime
-c -a
+(gdb) info threads
+(gdb) thread 7
+(gdb) bt
+(gdb) b is_prime
+(gdb) c -a
+(gdb) info locals
+(gdb) info args
 ```
 ...
