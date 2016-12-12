@@ -13,12 +13,19 @@ $ e-server --multiprocess
 # Start a program
 
 In a second terminal we start a host program:  
-Let's use e-prime from epiphany-examples for this tutorial.
+Let's use e-prime from epiphany-examples for this tutorial.  
+  
+Build the e-prime:
 
 ```
 $ cd ~/epiphany-examples/apps/e-prime
 $ git pull
 $ ./build.sh
+```
+
+Start the program. The `EHAL_GDBSERVER` environment variable will make `e-hal` start any epiphany program in a halted debug mode. This is useful if you want to be able to
+
+```
 $ EHAL_GDBSERVER=yes ./run.sh
 ```
 
@@ -38,7 +45,7 @@ Enable [non-stop](https://sourceware.org/gdb/onlinedocs/gdb/Non_002dStop-Mode.ht
 (gdb) set non-stop on
 ```
 
-Connect to the e-server. You'll need to adjust `localhost` to `parallella.local.` if you connect from your local computer.
+Connect to the e-server. You'll need to adjust `localhost` to `parallella.local.` if you use e-gdb from your local computer.
 
 ```
 (gdb) target extended-remote localhost:51000
@@ -59,8 +66,10 @@ Attach to the default process (workgroup). The default process contains all core
 Stop all processes:
 
 ```
-(gdb)interrupt -a
+(gdb) interrupt -a
 ```
+
+Show status for all threads:
 
 ```
 (gdb) info threads
