@@ -71,8 +71,11 @@ Show status for all threads:
 (gdb) info threads
 ```
 
-Ah, all threads are stopped, that's why e-prime reports zero primes/s.  
-Let's continue the *current thread* and see what happens in the e-prime terminal.
+Ah, all threads are stopped. This is because we started the host program with `EHAL_GDBSERVER=yes`.
+That's why e-prime reports zero primes/s. You'll notice that all programs are stopped in `_start()`. This is the low level program entry point, which is called even before `main()`. So it's possible to set a breakpoint on any early function call in the epiphany program, even `main()`.
+
+
+Now, let's continue the *current thread* and see what happens in the e-prime terminal.
 
 ```
 (gdb) continue
