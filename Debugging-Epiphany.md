@@ -15,7 +15,7 @@ $ e-server --multiprocess
 In a second terminal we start a host program:  
 Let's use e-prime from epiphany-examples for this tutorial.  
   
-Build the e-prime:
+Build e-prime:
 
 ```
 $ cd ~/epiphany-examples/apps/e-prime
