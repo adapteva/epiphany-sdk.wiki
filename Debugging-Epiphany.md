@@ -85,7 +85,7 @@ Now, let's continue the *current thread* and see what happens in the e-prime ter
 Press Ctrl-C to stop the thread
 ```
 
-It's also possibly to continue a thread in the background. Append `&` to continue a thread asynchronously. 
+It's also possible to continue a thread in the background. Append `&` to continue a thread asynchronously. 
 
 ```
 (gdb) continue &
