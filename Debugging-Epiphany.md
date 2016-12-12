@@ -59,7 +59,7 @@ List processes:
 (gdb) info os processes
 ```
 
-Attach to the default process (workgroup). The default process contains all cores that have not yet been manually assigned to a workgroup. To create a new process, use the `monitor workgroup` command. The syntax is `monitor workgroup [ROW0] [COL0] [ROWS] [COLS]`.
+Attach to the default process (workgroup). The default process contains all cores that have not yet been manually assigned to a workgroup. To create a new workgroup, use the `monitor workgroup` command. The syntax is `monitor workgroup [ROW0] [COL0] [ROWS] [COLS]`.
 
 ```
 (gdb) attach 1
