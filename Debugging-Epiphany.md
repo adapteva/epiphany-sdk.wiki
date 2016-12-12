@@ -72,31 +72,48 @@ Show status for all threads:
 ```
 
 Ah, all threads are stopped, that's why e-prime reports zero primes/s.  
-Let's continue the current thread and see what happens in the e-prime terminal.
+Let's continue the *current thread* and see what happens in the e-prime terminal.
 
 ```
-continue
-```
-
-```
-Press Ctrl-C
+(gdb) continue
 ```
 
 ```
-continue &
+Press Ctrl-C to stop the thread
 ```
 
+It's also possibly to continue a thread in the background. Append `&` to continue a thread asynchronously. 
+
 ```
-thread apply 9 bt
+(gdb) continue &
 ```
 
-Continue all threads:
+Now it's possible to issue commands to gdb while the thread is running in the background.
+Let's verify that the thread is really running.
+
+```
+(gdb) info threads
+```
+
+Use the `interrupt` command to stop a thread that was started asynchronously:
+
+```
+(gdb) interrupt
+```
+
+Verify that the thread is stopped:
+
+```
+(gdb) info threads
+```
+
+The `-a` flag is a shortcut to continue all threads:
 
 ```
 (gdb) continue -a &
 ```
 
-Interrupt all threads:
+Similarly `-a` can also be used to interrupt all threads:
 
 ```
 (gdb) interrupt -a
@@ -114,7 +131,7 @@ Continue all threads asynchronously:
 (gdb) continue -a &
 ```
 
-Detach from process
+Finally when you're done debugging, detach from process:
 
 ```
 (gdb) detach
