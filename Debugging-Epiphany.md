@@ -23,11 +23,13 @@ $ git pull
 $ ./build.sh
 ```
 
-Start the program. The `EHAL_GDBSERVER` environment variable will make `e-hal` start any epiphany program in a halted debug mode. This is useful if you want to be able to
+Start the program. `EHAL_GDBSERVER` will make `e-hal` start any epiphany program in a halted debug mode. This is useful if you want to be able to debug a program from the beginning.
 
 ```
 $ EHAL_GDBSERVER=yes ./run.sh
 ```
+
+You will notice that e-prime reports 0 primes factored / s. This is 
 
 # gdb
 
