@@ -29,7 +29,7 @@ Start the program. `EHAL_GDBSERVER` will make `e-hal` start any epiphany program
 $ EHAL_GDBSERVER=yes ./run.sh
 ```
 
-You will notice that e-prime reports 0 primes factored / s. This is 
+You will notice that e-prime reports 0 primes factored / s. This is because the epiphany cores are not running yet, because of `EHAL_GDBSERVER`. The next step is to attach with the e-gdb client and start debugging.
 
 # gdb
 
