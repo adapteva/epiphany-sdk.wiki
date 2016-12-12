@@ -65,50 +65,57 @@ Attach to the default process (workgroup). The default process contains all core
 (gdb) attach 1
 ```
 
-Stop all processes:
-
-```
-(gdb) interrupt -a
-```
-
 Show status for all threads:
 
 ```
 (gdb) info threads
 ```
 
-Switch to thread 7:
+Ah, all threads are stopped, that's why e-prime reports zero primes/s.  
+Let's continue the current thread and see what happens in the e-prime terminal.
 
 ```
-(gdb) thread 7
+continue
 ```
 
-Print backtrace for current thread:
-
 ```
-(gdb) bt
+Press Ctrl-C
 ```
 
-Set a breakpoint (will be applied to *all* threads):
+```
+continue &
+```
 
 ```
-(gdb) b is_prime
+thread apply 9 bt
 ```
 
 Continue all threads:
 
 ```
-(gdb) c -a
+(gdb) continue -a &
 ```
 
-Print local variables:
+Interrupt all threads:
 
 ```
-(gdb) info locals
+(gdb) interrupt -a
 ```
 
-Print function arguments:
+Set a breakpoint (will be applied to *all* threads):
 
 ```
-(gdb) info args
+(gdb) break is_prime
+```
+
+Continue all threads asynchronously:
+
+```
+(gdb) continue -a &
+```
+
+Detach from process
+
+```
+(gdb) detach
 ```
