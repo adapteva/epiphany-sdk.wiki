@@ -81,6 +81,8 @@ Now, let's continue the *current thread* and see what happens in the e-prime ter
 (gdb) continue
 ```
 
+Finally we can see some primes being generated in the e-prime terminal.
+
 ```
 Press Ctrl-C to stop the thread
 ```
