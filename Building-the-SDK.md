@@ -13,10 +13,10 @@ Before building the SDK, please make sure you have the required prerequisites in
 This section instructs how to build the latest stable SDK release. It assumes the [prerequisites](#installing-prerequisites) are already installed. The process requires at least 9 GB available disk space.
 
 #### Download the SDK build scripts
-This is a repeat of the process explained in [[Downloading the SDK]], made specific to the current 2016.3 branch.
+This is a repeat of the process explained in [[Downloading the SDK]], made specific to the current 2016.11 branch.
 
     mkdir buildroot && cd buildroot
-    git clone --branch 2016.3 https://github.com/adapteva/epiphany-sdk.git sdk
+    git clone --branch 2016.11 https://github.com/adapteva/epiphany-sdk.git sdk
 
 #### Cross compiling for ARM
 
@@ -67,7 +67,7 @@ Once begun, a successful build will end with the following message:
 export PATH=${EPIPHANY_BUILD_HOME}/esdk/tools/e-gnu/bin:$PATH
 ```
 
-Note that esdk is normally a symbolic link to the current esdk (e.g. esdk.2016.3), and e-gnu is also normally a symbolic link (to e.g. e-gnu.armv7l).
+Note that esdk is normally a symbolic link to the current esdk (e.g. esdk.2016.11), and e-gnu is also normally a symbolic link (to e.g. e-gnu.armv7l).
 
 After this, typing `epiphany-elf-gcc --version` or `e-gcc --version` should run Epiphany GCC and dump the version information.
 
