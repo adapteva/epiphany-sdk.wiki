@@ -5,7 +5,7 @@ This page acts as a short guide on how to build the SDK using the provided build
 ***
 
 ### Installing Prerequisites
-Before building the SDK, please make sure you have the required prerequisites installed. These are listed separately for [Linux](Building on Linux), [Windows](Building on Windows) and [OS X](Building on Mac).
+Before building the SDK, please make sure you have the required prerequisites installed. These are listed separately for [Linux](Building_on_Linux), [Windows](Building_on_Windows) and [Mac OS X](Building_on_Mac).
 
 ***
 
