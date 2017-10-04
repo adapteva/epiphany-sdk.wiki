@@ -18,21 +18,35 @@ This is a repeat of the process explained in [[Downloading the SDK]], made speci
     mkdir buildroot && cd buildroot
     git clone --branch 2016.11 https://github.com/adapteva/epiphany-sdk.git sdk
 
-#### Cross compiling for ARM
+#### Cross compiling for ARM (Parallella) on a x86_64 host
 
-    ./sdk/build-epiphany-sdk.sh -C -R -a armv7l -c arm-linux-gnueabihf
+```sh
+./sdk/build-epiphany-sdk.sh -C -c arm-linux-gnueabihf
+```
 
-You might need to adjust `arm-linux-gnueabihf` to match your cross compiler.
+This will build the toolchain for ARM, and Epiphany host libraries for ARM.  
+
+You might need to adjust `arm-linux-gnueabihf` to match your cross compiler.  
 
 #### Building for Intel x86_64 (on x86_64)
 
-    ./sdk/build-epiphany-sdk.sh -C -R -a x86_64
+```sh
+./sdk/build-epiphany-sdk.sh -C
+```
 
-#### Building on the Parallella
+This will build the toolchain for x86_64, and the Epiphany host libraries for ARM.
 
-    ./sdk/build-epiphany-sdk.sh -C -R -a armv7l
+
+#### Building on the Parallella for ARM
+
+```sh
+    ./sdk/build-epiphany-sdk.sh -C
+```
+
+This will build the toolchain for ARM, and the Epiphany host libraries for ARM.
 
 Building on the Parallella is slow and can take several hours. This depends a lot on your uSD-card.
+
 
 ***
 
