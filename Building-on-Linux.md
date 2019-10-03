@@ -22,7 +22,7 @@ These packages can be installed via `apt-get install`, the Synaptic Package Mana
 ### Fedora
 With a standard Fedora Desktop install, these are instead named:
 
-    make automake gcc gcc-c++ kernel-devel git bison flex gcc gmp-devel libmpc-devel ncurses-devel mpfr-devel texinfo xz lzip zip
+    make automake gcc gcc-c++ kernel-devel git bison flex gcc gmp-devel libmpc-devel ncurses-devel mpfr-devel texinfo xz lzip zip compat-guile18
 
 The default ARM/Linux cross-toolchain that is available on Fedora uses the softfloat ABI. Therefore it **cannot** be used with the Parallella Linux distribution (Linaro Nano). If you want to compile binaries for Linaro Nano on Fedora we recommend that you download a stable toolchain from Linaro here:
 
